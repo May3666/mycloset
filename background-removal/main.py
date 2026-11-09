@@ -9,6 +9,8 @@ from PIL import Image, ImageOps, UnidentifiedImageError
 from rembg import new_session, remove
 from starlette.concurrency import run_in_threadpool
 
+import utils.transport
+import utils.session
 MAX_UPLOAD_BYTES = 15 * 1024 * 1024
 MAX_IMAGE_PIXELS = 20_000_000
 SUPPORTED_FORMATS = {"PNG", "JPEG", "WEBP"}
